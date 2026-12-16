@@ -48,7 +48,7 @@
     "prettier": "3.9.10",
     "tailwindcss": "4.3.3",
     "typescript": "7.0.2",
-    "vite": "8.3.4"
+    "vite": "8.3.7"
   },
   "description": "Local-first Claude Code and Codex usage dashboard",
   "license": "MIT",
